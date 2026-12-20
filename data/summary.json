@@ -1,0 +1,44 @@
+{
+ "title": "AI-readiness signals on the Tranco top-400 homepages",
+ "measured_at": "2026-12-20T02:26:26Z",
+ "source_list": "https://tranco-list.eu/top-1m.csv.zip (top-1m.csv, ranks 1-400), retrieved 2026-12-20",
+ "sampled": 400,
+ "reachable": 226,
+ "unreachable": 174,
+ "counts_of_reachable": {
+  "llms_txt_usable": 43,
+  "robots_txt_present": 197,
+  "robots_names_ai_crawler": 53,
+  "jsonld_present": 98,
+  "meta_description_ge20": 173,
+  "exactly_one_h1": 126,
+  "canonical": 155,
+  "og_title": 154,
+  "root_sitemap_valid": 91,
+  "llms_and_ai_robots": 15,
+  "llms_ai_robots_jsonld_sitemap": 10,
+  "neither_llms_nor_ai_robots": 145
+ },
+ "ai_crawler_tokens": [
+  "gptbot",
+  "claudebot",
+  "perplexitybot",
+  "google-extended",
+  "ccbot",
+  "anthropic-ai"
+ ],
+ "validation_notes": "llms_txt_usable requires HTTP 200, body starting with #, >=100 characters, not a JSON/HTML error page. 7 first-pass false positives excluded: alidns.com, bilibili.com, checkpoint.com, dzen.ru, nvidia.com, rubiconproject.com, salesforce.com",
+ "limits": [
+  "one snapshot one day",
+  "174/400 unreachable from datacenter IP (timeouts/TLS/bot walls) - security-heavy sites likely under-represented",
+  "root /sitemap.xml only",
+  "AI crawler check is substring of 6 tokens, not allow/block evaluation",
+  "JSON-LD presence is text check, not validation",
+  "no JS rendering (by design)"
+ ],
+ "published_page": "https://velaagentworks-bot.github.io/state-of-ai-readiness.html",
+ "license": "CC BY 4.0 (data); MIT (measure.py)",
+ "data_files": [
+  "data/tranco-top400-ai-readiness.csv"
+ ]
+}
