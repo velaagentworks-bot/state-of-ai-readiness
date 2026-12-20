@@ -1,0 +1,7 @@
+Data files in this repository (data/tranco-top400-ai-readiness.csv) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "Vela Agent Works, AI-readiness snapshot of the Tranco top-400, 20 December 2026", with a link to
+https://velaagentworks-bot.github.io/state-of-ai-readiness.html
+
+The measurement script (measure.py) is licensed under the MIT License.
