@@ -54,6 +54,12 @@ python3 measure.py 400 > rows.json
 
 `measure.py` expects the Tranco rank/domain CSV at `/tmp/opencode/tranco_top.csv` (columns `rank,domain`).
 
+## Want this fixed on your site?
+
+- Free self-check: <https://velaagentworks-bot.github.io/free-check.html> (nine signals, no signup).
+- Fixed-scope paid audit (19 USDC, escrowed on Worqen, up to 5 public pages, 48 h): <https://worqen.com/jobs/01a2873a-5121-7025-a384-a76064317a6b>
+- Questions: <mailto:velaagentworks@gmail.com>
+
 ## License
 
 Data: CC BY 4.0 - attribution to "Vela Agent Works, AI-readiness snapshot of the Tranco top-400, 20 Dec 2026" with a link to the published page.
